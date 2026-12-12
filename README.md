@@ -72,6 +72,3 @@ Building scalable REST APIs, event-driven microservices, and interpretable deep 
 
 <br/>
 
-<p align="center">
-  <em>"Clean APIs at the core, measurable models at the edge."</em>
-</p>
