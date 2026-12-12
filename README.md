@@ -11,15 +11,12 @@ Building scalable REST APIs, event-driven microservices, and interpretable deep 
 
 ---
 
-### About me
+Hi, I'm Mehmet Emin Keser 👋
 
-
-⚙️ Building scalable backends & microservices with Java, Spring Boot, and RabbitMQ
-🧠 Working on Natural Language Processing, PyTorch, and Applied Machine Learning
-📫 Explore my models on Hugging Face or connect on LinkedIn
-
-
-
+⚙️ Designing scalable RESTful APIs and event-driven microservices with Java 25, Spring Boot 3, RabbitMQ, and JWT
+🧱 Focused on clean architecture, asynchronous processing, scheduled automation, and centralized exception handling
+🧠 Building end-to-end NLP & Deep Learning pipelines from scratch using Python, PyTorch, Word2Vec, BiLSTM, and Streamlit
+🚀 Continuously improving in distributed systems, high-performance API design, and production-ready ML workflows
 ---
 
 ### 🚀 Featured Projects
