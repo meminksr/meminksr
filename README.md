@@ -11,15 +11,12 @@ Building scalable REST APIs, event-driven microservices, and interpretable deep 
 
 ---
 
-### Tech Stack
+### About me
 
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+⚙️ Building scalable backends & microservices with Java, Spring Boot, and RabbitMQ
+🧠 Working on Natural Language Processing, PyTorch, and Applied Machine Learning
+📫 Explore my models on Hugging Face or connect on LinkedIn
 
 
 
