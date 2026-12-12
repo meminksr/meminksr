@@ -1,7 +1,7 @@
 ## Hi there 👋
 <div align="center">
 
-# Hi, I'm Mehmet Emin Keser
+# I'm Mehmet Emin Keser
 
 **Backend Engineer (Java & Spring Boot) · Applied NLP & Machine Learning**
 
