@@ -11,14 +11,6 @@ Building scalable REST APIs, event-driven microservices, and interpretable deep 
 
 ---
 
-Hi, I'm Mehmet Emin Keser 👋
-
-⚙️ Designing scalable RESTful APIs and event-driven microservices with Java 25, Spring Boot 3, RabbitMQ, and JWT
-🧱 Focused on clean architecture, asynchronous processing, scheduled automation, and centralized exception handling
-🧠 Building end-to-end NLP & Deep Learning pipelines from scratch using Python, PyTorch, Word2Vec, BiLSTM, and Streamlit
-🚀 Continuously improving in distributed systems, high-performance API design, and production-ready ML workflows
----
-
 ### 🚀 Featured Projects
 
 <table>
