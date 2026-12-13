@@ -3,7 +3,8 @@
 
 # I'm Mehmet Emin Keser
 
-I like building things from scratch and figuring out how complex problems can be broken down into simple, reliable solutions. Software is where my curiosity meets problem-solving—I’m always learning, breaking things, and trying to build them a little better than I did yesterday.
+I like building things from scratch and figuring out how complex problems can be broken down into simple, reliable solutions. 
+Software is where my curiosity meets problem-solving—I’m always learning, breaking things, and trying to build them a little better than I did yesterday.
 
 </div>
 
