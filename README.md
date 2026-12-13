@@ -3,9 +3,7 @@
 
 # I'm Mehmet Emin Keser
 
-**Backend Engineer (Java & Spring Boot) · Applied NLP & Machine Learning**
-
-Building scalable REST APIs, event-driven microservices, and interpretable deep learning pipelines.
+I like building things from scratch and figuring out how complex problems can be broken down into simple, reliable solutions. Software is where my curiosity meets problem-solving—I’m always learning, breaking things, and trying to build them a little better than I did yesterday.
 
 </div>
 
